@@ -25,7 +25,7 @@ Shared by [CESRB Creative LLC](https://cesrbcreative.com) as a small open-source
 
 ### Display
 
-[![AULA Studio Display with an animated image preview and upload controls](docs/screenshots/display.png)](docs/screenshots/display.png)
+[![AULA Studio Display with an empty image preview and upload controls](docs/screenshots/display.png)](docs/screenshots/display.png)
 
 <table>
   <tr>
