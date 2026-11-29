@@ -6,7 +6,7 @@
 
 Native Linux customization for the AULA S75 Pro.
 
-![Release](https://img.shields.io/badge/release-v0.5.0-FF2D8A?style=flat-square)
+![Release](https://img.shields.io/badge/release-v0.5.1-FF2D8A?style=flat-square)
 ![Platform](https://img.shields.io/badge/tested-Fedora%2044%20KDE-34343E?style=flat-square)
 ![Connection](https://img.shields.io/badge/connection-USB-34343E?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-34343E?style=flat-square)
