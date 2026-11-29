@@ -11,7 +11,7 @@ Native Linux customization for the AULA S75 Pro.
 ![Connection](https://img.shields.io/badge/connection-USB-34343E?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-34343E?style=flat-square)
 
-[Installation](#installation) · [Features](#features) · [Compatibility](#compatibility) · [Keyboard guide](app/keyboard-guide.html)
+[Installation](#installation) · [Screenshots](#screenshots) · [Features](#features) · [Compatibility](#compatibility) · [Keyboard guide](app/keyboard-guide.html)
 
 </div>
 
@@ -20,6 +20,39 @@ Native Linux customization for the AULA S75 Pro.
 A lightweight, unofficial Python/Qt desktop utility built for the S75 Pro. Customize your keyboard without Windows, Wine, or a virtual machine.
 
 Shared by [CESRB Creative LLC](https://cesrbcreative.com) as a small open-source contribution to the Linux community.
+
+## Screenshots
+
+### Display
+
+[![AULA Studio Display with an animated image preview and upload controls](docs/screenshots/display.png)](docs/screenshots/display.png)
+
+<table>
+  <tr>
+    <td rowspan="2" align="center" valign="middle">
+      <a href="docs/screenshots/lighting.png"><img src="docs/screenshots/lighting.png" width="200" alt="Lighting dialog with RGB effects, brightness, and color controls"></a><br>
+      <strong>Lighting</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/per-key-rgb.png"><img src="docs/screenshots/per-key-rgb.png" width="350" alt="Per-key RGB editor with a selectable keyboard layout"></a><br>
+      <strong>Per-key RGB</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/key-mapping.png"><img src="docs/screenshots/key-mapping.png" width="350" alt="Key mapping editor with base and Fn layer controls"></a><br>
+      <strong>Key mapping</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/macros.png"><img src="docs/screenshots/macros.png" width="350" alt="Macro editor with action and assignment controls"></a><br>
+      <strong>Macros</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/keyboard-guide.png"><img src="docs/screenshots/keyboard-guide.png" width="350" alt="Offline S75 Pro keyboard guide showing shortcuts"></a><br>
+      <strong>Keyboard guide</strong>
+    </td>
+  </tr>
+</table>
 
 ## Features
 
@@ -77,7 +110,7 @@ See [usage notes and limitations](docs/USAGE.md) before writing configurations t
 
 ```text
 app/             Python/Qt application and offline guide
-docs/            Usage and release notes
+docs/            Usage notes and screenshots
 packaging/udev/  USB access rule
 scripts/         Desktop launcher installer
 ```
