@@ -69,7 +69,7 @@ Keep the cloned directory in place after installing the launcher. Do not run the
 | Other Linux distributions and keyboard models | Unverified |
 | Bluetooth / 2.4 GHz configuration | Not supported |
 
-The preceding v0.5 build passed 43 of 47 user-reported hardware checks. The four failed device settings and other unverified settings controls were removed from the release copy. That cleaned build still requires a smoke test.
+The preceding v0.5 build passed 43 of 47 user-reported hardware checks. The four failed device settings and other unverified settings controls were removed from the release copy. The reorganized, cleaned GitHub build subsequently passed **all 15 final acceptance checks** (4 application, 9 hardware and 2 documentation) on the same keyboard and Fedora environment. These are user-reported physical hardware tests, not a certification of other devices.
 
 See [usage notes and limitations](docs/USAGE.md) before writing configurations to the keyboard.
 
